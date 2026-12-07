@@ -39,7 +39,7 @@ AI agents do their best work when they can use the web like a person: open pages
 | [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Google MCP server and CLI that lets coding agents control and inspect a live Chrome browser |
 | [Playwright MCP](https://github.com/microsoft/playwright-mcp) | Playwright MCP server for browser automation by AI agents. |
 | [Lightpanda](https://github.com/lightpanda-io/browser) | Headless browser for AI agents with agent mode and native MCP server
-|[OpenBase](https://openbase.afterfault.com)|open-source browser infrastructure that gives every AI agent its own real Chromium, on your laptop, servers or Kubernetes.| |
+| [OpenBase](https://openbase.afterfault.com) | open-source browser infrastructure that gives every AI agent its own real Chromium, on your laptop, servers or Kubernetes. | |
 
 ## Hosted Browsers and Web Data
 

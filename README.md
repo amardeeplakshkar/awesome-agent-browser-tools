@@ -1,12 +1,12 @@
 # 🌐 Awesome Agent Browser Tools
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-agent-browser-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-agent-browser-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-25-blue.svg)](https://github.com/amardeeplakshkar/awesome-agent-browser-tools)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-agent-browser-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-agent-browser-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-27-blue.svg)](https://github.com/amardeeplakshkar/awesome-agent-browser-tools)
 
 A curated list of browser tools for AI agents - Browser Use, Firecrawl, Agent Browser and more frameworks, CLIs, MCP tools and hosted browsers that let AI agents browse and automate the web.
 
 ## Why This List
 
-AI agents do their best work when they can use the web like a person: open pages, click, fill forms and pull out data. Agent browser tools give them that browser. This list keeps it simple: 25 browser tools for AI agents, covering browser agent frameworks, browser CLIs and MCP tools, hosted browsers and web data tools, and agentic browsers and extensions. Consumer AI browsers on their own, and general desktop computer-use agents, do not fit this list. Each entry is one line: name, what it does, and link.
+AI agents do their best work when they can use the web like a person: open pages, click, fill forms and pull out data. Agent browser tools give them that browser. This list keeps it simple: 27 browser tools for AI agents, covering browser agent frameworks, browser CLIs and MCP tools, hosted browsers and web data tools, and agentic browsers and extensions. Consumer AI browsers on their own, and general desktop computer-use agents, do not fit this list. Each entry is one line: name, what it does, and link.
 
 ## Contents
 
@@ -39,7 +39,7 @@ AI agents do their best work when they can use the web like a person: open pages
 | [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Google MCP server and CLI that lets coding agents control and inspect a live Chrome browser |
 | [Playwright MCP](https://github.com/microsoft/playwright-mcp) | Playwright MCP server for browser automation by AI agents. |
 | [Lightpanda](https://github.com/lightpanda-io/browser) | Headless browser for AI agents with agent mode and native MCP server
-| [OpenBase](https://openbase.afterfault.com) | open-source browser infrastructure that gives every AI agent its own real Chromium, on your laptop, servers or Kubernetes. | |
+| [OpenBase](https://openbase.afterfault.com) | open-source browser infrastructure that gives every AI agent its own real Chromium, on your laptop, servers or Kubernetes. |
 
 ## Hosted Browsers and Web Data
 
@@ -51,6 +51,7 @@ AI agents do their best work when they can use the web like a person: open pages
 | [Hyperbrowser](https://www.hyperbrowser.ai/) | Cloud-hosted browser platform for AI agents to browse, extract data and run web tasks. |
 | [Notte](https://github.com/nottelabs/notte) | Cloud browser infrastructure and web automation platform for AI and coding agents. |
 | [AgentQL](https://github.com/tinyfish-io/agentql) | Query language and Playwright tools connecting AI agents to the web for interaction and extraction. |
+| [Perplexity Agent API Browser](https://www.perplexity.ai/en-GB/hub/blog/introducing-the-browser-in-the-agent-api) | Chromium browser in the Perplexity Agent API sandbox that lets agents click, type, fill forms and read pages as an accessibility tree. |
 
 ## Agentic Browsers and Extensions
 
@@ -61,6 +62,7 @@ AI agents do their best work when they can use the web like a person: open pages
 | [Obscura](https://github.com/h4ckf0r0day/obscura) | Headless browser for AI agents and web scraping. |
 | [Ego Lite](https://github.com/citrolabs/ego-lite) | Browser for AI agents to run web automation while sharing logged-in browser state. |
 | [Aux Browser](https://withaux.com/docs/agent-browser) | Free Chromium browser for Mac that lets Claude Code, Codex and other agents browse signed in as you through its CLI and MCP server. |
+| [Dew](https://github.com/computer-agent-labs/dew) | Free Mac browser with a built-in agent plus CLI and MCP so Claude Code, Codex and other agents can drive real tabs - 500 free AI credits a month. |
 
 ## Contributing
 

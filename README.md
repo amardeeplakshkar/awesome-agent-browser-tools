@@ -1,12 +1,12 @@
 # 🌐 Awesome Agent Browser Tools
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-agent-browser-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-agent-browser-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-31-blue.svg)](https://github.com/amardeeplakshkar/awesome-agent-browser-tools)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-agent-browser-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-agent-browser-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-33-blue.svg)](https://github.com/amardeeplakshkar/awesome-agent-browser-tools)
 
 A curated list of browser tools for AI agents - Browser Use, Firecrawl, Agent Browser and more frameworks, CLIs, MCP tools and hosted browsers that let AI agents browse and automate the web.
 
 ## Why This List
 
-AI agents do their best work when they can use the web like a person: open pages, click, fill forms and pull out data. Agent browser tools give them that browser. This list keeps it simple: 31 browser tools for AI agents, covering browser agent frameworks, browser CLIs and MCP tools, hosted browsers and web data tools, and agentic browsers and extensions. Consumer AI browsers on their own, and general desktop computer-use agents, do not fit this list. Each entry is one line: name, what it does, and link.
+AI agents do their best work when they can use the web like a person: open pages, click, fill forms and pull out data. Agent browser tools give them that browser. This list keeps it simple: 33 browser tools for AI agents, covering browser agent frameworks, browser CLIs and MCP tools, hosted browsers and web data tools, and agentic browsers and extensions. Consumer AI browsers on their own, and general desktop computer-use agents, do not fit this list. Each entry is one line: name, what it does, and link.
 
 ## Contents
 
@@ -41,6 +41,7 @@ AI agents do their best work when they can use the web like a person: open pages
 | [Lightpanda](https://github.com/lightpanda-io/browser) | Headless browser for AI agents with agent mode and native MCP server
 | [OpenBase](https://openbase.afterfault.com) | open-source browser infrastructure that gives every AI agent its own real Chromium, on your laptop, servers or Kubernetes. |
 | [BrowserControl](https://github.com/adityasasidhar/browsercontrol) | MCP server that lets agents drive a real Chromium or Firefox browser locally, clicking numbered elements in annotated screenshots. |
+| [Agent360 Browser MCP](https://github.com/agent360dev/browser-mcp) | MIT Chrome extension and MCP server that lets agents work in your signed-in Chrome and ask you on the page for a 2FA code or a decision - 47 tools, no account. |
 
 ## Hosted Browsers and Web Data
 
@@ -67,6 +68,7 @@ AI agents do their best work when they can use the web like a person: open pages
 | [Dew](https://github.com/computer-agent-labs/dew) | Free Mac browser with a built-in agent plus CLI and MCP so Claude Code, Codex and other agents can drive real tabs - 500 free AI credits a month. |
 | [Shuttle](https://github.com/shuttle-browser/shuttle) | Open-source Chromium fork for AI agents with a built-in MCP server and per-agent logged-in identities. |
 | [Browser Copilot](https://github.com/dcc123456/browser-copilot) | Chrome and Firefox side-panel browser agent with record-and-replay workflows, scheduled tasks and an MCP bridge for coding agents - free for noncommercial use. |
+| [Feather Browser](https://github.com/ShikeChen01/feather-browser) | Free MIT ultra-light browser runtime for AI agent automations with a built-in MCP server, using far less memory than Chrome - Windows, Linux and macOS. |
 
 ## Contributing
 

@@ -40,7 +40,7 @@ AI agents do their best work when they can use the web like a person: open pages
 | [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Google MCP server and CLI that lets coding agents control and inspect a live Chrome browser |
 | [Playwright MCP](https://github.com/microsoft/playwright-mcp) | Playwright MCP server for browser automation by AI agents. |
 | [Lightpanda](https://github.com/lightpanda-io/browser) | Headless browser for AI agents with agent mode and native MCP server |
-| [OpenBase](https://openbase.afterfault.com) | Open-source browser infrastructure that gives every AI agent its own real Chromium, on your laptop, servers or Kubernetes. |
+| [OpenBase](https://openbase.afterfault.com) | open-source browser infrastructure that gives every AI agent its own real Chromium, on your laptop, servers or Kubernetes. |
 | [BrowserControl](https://github.com/adityasasidhar/browsercontrol) | MCP server that lets agents drive a real Chromium or Firefox browser locally, clicking numbered elements in annotated screenshots. |
 | [Agent360 Browser MCP](https://github.com/agent360dev/browser-mcp) | MIT Chrome extension and MCP server that lets agents work in your signed-in Chrome and ask you on the page for a 2FA code or a decision - 47 tools, no account. |
 | [Browser Controller](https://github.com/compnew2006/browser-controller) | MCP server and Chrome extension that lets agents drive your real logged-in browser with sessions and logins. |
@@ -53,9 +53,9 @@ AI agents do their best work when they can use the web like a person: open pages
 | [Browserbase](https://www.browserbase.com/) | Browser-as-a-service giving AI agents real browser sessions and access to the web. |
 | [Steel](https://github.com/steel-dev/steel-browser) | Open-source browser API for AI agents and apps. |
 | [Hyperbrowser](https://www.hyperbrowser.ai/) | Cloud-hosted browser platform for AI agents to browse, extract data and run web tasks. |
-| [Notte](https://github.com/nottelabs/notte) | Cloud browser infrastructure and web automation platform for AI agents and coding agents. |
+| [Notte](https://github.com/nottelabs/notte) | Cloud browser infrastructure and web automation platform for AI and coding agents. |
 | [AgentQL](https://github.com/tinyfish-io/agentql) | Query language and Playwright tools connecting AI agents to the web for interaction and extraction. |
-| [Perplexity Agent API Browser](https://www.perplexity.ai/en-GB/hub/blog/introducing-the-browser-in-the-agent-api) | Chromium browser in the Perplexity Agent API sandbox that lets agents click, type, fill forms and read pages by accessibility tree. |
+| [Perplexity Agent API Browser](https://www.perplexity.ai/en-GB/hub/blog/introducing-the-browser-in-the-agent-api) | Chromium browser in the Perplexity Agent API sandbox that lets agents click, type, fill forms and read pages as an accessibility tree. |
 | [Kernel](https://www.kernel.sh/browsers) | Sandboxed cloud-hosted Chromium sessions that give AI agents a real browser, with persistent logins and live view. |
 
 ## Agentic Browsers and Extensions
@@ -68,7 +68,7 @@ AI agents do their best work when they can use the web like a person: open pages
 | [Ego Lite](https://github.com/citrolabs/ego-lite) | Browser for AI agents to run web automation while sharing logged-in browser state. |
 | [Aux Browser](https://withaux.com/docs/agent-browser) | Free Chromium browser for Mac that lets Claude Code, Codex and other agents browse signed in as you through its CLI and MCP server. |
 | [Dew](https://github.com/computer-agent-labs/dew) | Free Mac browser with a built-in agent plus CLI and MCP so Claude Code, Codex and other agents can drive real tabs - 500 free AI credits a month. |
-| [Shuttle](https://github.com/shuttle-browser/shuttle) | Open-source Chromium fork for AI agents with browser tools, MCP server and per-agent logged-in identities. |
+| [Shuttle](https://github.com/shuttle-browser/shuttle) | Open-source Chromium fork for AI agents with a built-in MCP server and per-agent logged-in identities. |
 | [Browser Copilot](https://github.com/dcc123456/browser-copilot) | Chrome and Firefox side-panel browser agent with record-and-replay workflows, scheduled tasks and an MCP bridge for coding agents - free for noncommercial use. |
 | [Feather Browser](https://github.com/ShikeChen01/feather-browser) | Free MIT ultra-light browser runtime for AI agent automations with a built-in MCP server, using far less memory than Chrome - Windows, Linux and macOS. |
 

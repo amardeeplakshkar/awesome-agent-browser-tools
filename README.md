@@ -1,19 +1,19 @@
 # Awesome Agent Browser Tools - Browser Tools for AI Agents
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-agent-browser-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-agent-browser-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-34-blue.svg)](https://github.com/amardeeplakshkar/awesome-agent-browser-tools)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-agent-browser-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-agent-browser-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-35-blue.svg)](https://github.com/amardeeplakshkar/awesome-agent-browser-tools)
 
-A curated list of 34 browser tools for AI agents - Browser Use, Firecrawl, Agent Browser and more frameworks, CLIs, MCP tools and hosted browsers that let AI agents browse and automate the web. Every entry verified.
+A curated list of 35 browser tools for AI agents - Browser Use, Firecrawl, Agent Browser and more frameworks, CLIs, MCP tools and hosted browsers that let AI agents browse and automate the web. Every entry verified.
 
 ## Why This List
 
-AI agents do their best work when they can use the web like a person: open pages, click, fill forms and pull out data. Agent browser tools give them that browser. This list keeps it simple: 34 browser tools for AI agents, covering browser agent frameworks, browser CLIs and MCP tools, hosted browsers and web data tools, and agentic browsers and extensions. Consumer AI browsers on their own, and general desktop computer-use agents, do not fit this list. Each entry is one line: name, what it does, and link.
+AI agents do their best work when they can use the web like a person: open pages, click, fill forms and pull out data. Agent browser tools give them that browser. This list keeps it simple: 35 browser tools for AI agents, covering browser agent frameworks, browser CLIs and MCP tools, hosted browsers and web data tools, and agentic browsers and extensions. Consumer AI browsers on their own, and general desktop computer-use agents, do not fit this list. Each entry is one line: name, what it does, and link.
 
 ## Contents
 
 - [Browser Agent Frameworks](#browser-agent-frameworks) - 7 browser agent frameworks
 - [Browser CLIs and MCP Tools](#browser-clis-and-mcp-tools) - 10 browser CLIs and MCP tools
 - [Hosted Browsers and Web Data](#hosted-browsers-and-web-data) - 8 hosted browsers and web data tools
-- [Agentic Browsers and Extensions](#agentic-browsers-and-extensions) - 9 agentic browsers and extensions
+- [Agentic Browsers and Extensions](#agentic-browsers-and-extensions) - 10 agentic browsers and extensions
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
 - [License](#license)
@@ -71,6 +71,7 @@ AI agents do their best work when they can use the web like a person: open pages
 | [Shuttle](https://github.com/shuttle-browser/shuttle) | Open-source Chromium fork for AI agents with a built-in MCP server and per-agent logged-in identities. |
 | [Browser Copilot](https://github.com/dcc123456/browser-copilot) | Chrome and Firefox side-panel browser agent with record-and-replay workflows, scheduled tasks and an MCP bridge for coding agents - free for noncommercial use. |
 | [Feather Browser](https://github.com/ShikeChen01/feather-browser) | Free MIT ultra-light browser runtime for AI agent automations with a built-in MCP server, using far less memory than Chrome - Windows, Linux and macOS. |
+| [Ethos](https://ethos-browser.com) | Mac browser for AI agents where each agent works in its own persona with stored sign-ins, driven from a CLI by Claude Code, Codex or your own agent, with live human takeover and approvals - access by application. |
 
 ## Related Lists
 

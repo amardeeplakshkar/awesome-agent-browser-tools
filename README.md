@@ -75,7 +75,7 @@ AI agents do their best work when they can use the web like a person: open pages
 | [Browser Copilot](https://github.com/dcc123456/browser-copilot) | Chrome and Firefox side-panel browser agent with record-and-replay workflows, scheduled tasks and an MCP bridge for coding agents - free for noncommercial use. |
 | [Feather Browser](https://github.com/ShikeChen01/feather-browser) | Free MIT ultra-light browser runtime for AI agent automations with a built-in MCP server, using far less memory than Chrome - Windows, Linux and macOS. |
 | [WebGenie](https://github.com/derpx06/webgenie) | Open-source Chrome extension that runs an LLM browser agent entirely inside your browser, no backend. |
-| [Browser4Agent](https://github.com/mantou132/browser4agent) | Open-source MCP service and browser extension that lets AI agents use your real logged-in Chrome, Edge or Firefox tabs, with site-specific page tools. 
+| [Browser4Agent](https://github.com/mantou132/browser4agent) | Open-source MCP service and browser extension that lets AI agents use your real logged-in Chrome, Edge or Firefox tabs, with site-specific page tools. |
 | [Stoic Browser](https://stoicbrowser.com/) | Free desktop browser for AI agents with signed-in workspaces per product, an MCP server and 25 coding agents built in, no account needed. |
 | [BrowserDo·Embiody](https://embiody.com/browserdo/) | Open-source MCP server plus free browser built for AI agents to work in background tabs with your sign-ins, no account needed. |
 

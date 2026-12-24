@@ -47,6 +47,7 @@ AI agents do their best work when they can use the web like a person: open pages
 | [Browser-Pilot](https://github.com/kasonye/browser-pilot) | Ultra-fast native CDP browser QA engine and MCP server for AI coding agents, no Playwright or Puppeteer. |
 | [browser-cli](https://github.com/phnx-labs/browser-cli) | Lets a coding agent use your signed-in Chrome, Arc, Brave, Edge, Comet or Firefox, locally or over SSH. |
 | [b4AI](https://github.com/elwyndraker/b4ai) | Open-source Rust headless browser for AI agents with compact text snapshots, MCP server and human approval for sensitive actions. |
+| [Interceptor](https://github.com/Hacker-Valley-Media/Interceptor) | Browser automation CLI and MCP server for AI agents that drives your signed-in browser, native desktop apps and a real iPhone, with a browser-only edition. |
 
 ## Hosted Browsers and Web Data
 
@@ -78,7 +79,6 @@ AI agents do their best work when they can use the web like a person: open pages
 | [Browser4Agent](https://github.com/mantou132/browser4agent) | Open-source MCP service and browser extension that lets AI agents use your real logged-in Chrome, Edge or Firefox tabs, with site-specific page tools. |
 | [Stoic Browser](https://stoicbrowser.com/) | Free desktop browser for AI agents with signed-in workspaces per product, an MCP server and 25 coding agents built in, no account needed. |
 | [BrowserDo·Embiody](https://embiody.com/browserdo/) | Open-source MCP server plus free browser built for AI agents to work in background tabs with your sign-ins, no account needed. |
-| [Interceptor](https://github.com/Hacker-Valley-Media/Interceptor) | Browser automation CLI and MCP server for AI agents that drives your signed-in browser, native desktop apps and a real iPhone, with a browser-only edition. |
 
 ## Related Lists
 

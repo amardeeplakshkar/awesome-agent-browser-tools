@@ -1,17 +1,17 @@
 # Awesome Agent Browser Tools - Browser Tools for AI Agents
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-agent-browser-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-agent-browser-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-43-blue.svg)](https://github.com/amardeeplakshkar/awesome-agent-browser-tools)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-agent-browser-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-agent-browser-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-45-blue.svg)](https://github.com/amardeeplakshkar/awesome-agent-browser-tools)
 
-A curated list of 43 browser tools for AI agents - Browser Use, Firecrawl, Agent Browser and more frameworks, CLIs, MCP tools and hosted browsers that let AI agents browse and automate the web. Every entry verified.
+A curated list of 45 browser tools for AI agents - Browser Use, Firecrawl, Agent Browser and more frameworks, CLIs, MCP tools and hosted browsers that let AI agents browse and automate the web. Every entry verified.
 
 ## Why This List
 
-AI agents do their best work when they can use the web like a person: open pages, click, fill forms and pull out data. Agent browser tools give them that browser. This list keeps it simple: 43 browser tools for AI agents, covering browser agent frameworks, browser CLIs and MCP tools, hosted browsers and web data tools, and agentic browsers and extensions. Consumer AI browsers on their own, and general desktop computer-use agents, do not fit this list. Each entry is one line: name, what it does, and link.
+AI agents do their best work when they can use the web like a person: open pages, click, fill forms and pull out data. Agent browser tools give them that browser. This list keeps it simple: 45 browser tools for AI agents, covering browser agent frameworks, browser CLIs and MCP tools, hosted browsers and web data tools, and agentic browsers and extensions. Consumer AI browsers on their own, and general desktop computer-use agents, do not fit this list. Each entry is one line: name, what it does, and link.
 
 ## Contents
 
 - [Browser Agent Frameworks](#browser-agent-frameworks) - 7 browser agent frameworks
-- [Browser CLIs and MCP Tools](#browser-clis-and-mcp-tools) - 15 browser CLIs and MCP tools
+- [Browser CLIs and MCP Tools](#browser-clis-and-mcp-tools) - 17 browser CLIs and MCP tools
 - [Hosted Browsers and Web Data](#hosted-browsers-and-web-data) - 8 hosted browsers and web data tools
 - [Agentic Browsers and Extensions](#agentic-browsers-and-extensions) - 13 agentic browsers and extensions
 - [Related Lists](#related-lists)
@@ -49,6 +49,8 @@ AI agents do their best work when they can use the web like a person: open pages
 | [b4AI](https://github.com/elwyndraker/b4ai) | Open-source Rust headless browser for AI agents with compact text snapshots, MCP server and human approval for sensitive actions. |
 | [Interceptor](https://github.com/Hacker-Valley-Media/Interceptor) | Browser automation CLI and MCP server for AI agents that drives your signed-in browser, native desktop apps and a real iPhone, with a browser-only edition. |
 | [browserfriend](https://github.com/singh-pk/browserfriend) | Free open-source Apache-2.0 MCP server that lets AI agents use a real Chrome at a human pace with a prompt-injection guard, using far fewer tokens than Playwright MCP. |
+| [Scout](https://github.com/klarlabs-studio/scout) | Open-source Go CLI and MCP server for browser automation in one binary, with verified actions and durable task runs, no account. |
+| [Ghosthand](https://github.com/0xweird0/ghosthand) | Free open-source MCP server that lets agents read pages as compact text and click, type, drag and draw with a visible cursor in Chrome and Firefox, 100% local. |
 
 ## Hosted Browsers and Web Data
 

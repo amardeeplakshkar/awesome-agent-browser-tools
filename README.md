@@ -1,19 +1,19 @@
 # Awesome Agent Browser Tools - Browser Tools for AI Agents
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-agent-browser-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-agent-browser-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-45-blue.svg)](https://github.com/amardeeplakshkar/awesome-agent-browser-tools)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-agent-browser-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-agent-browser-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-48-blue.svg)](https://github.com/amardeeplakshkar/awesome-agent-browser-tools)
 
-A curated list of 45 browser tools for AI agents - Browser Use, Firecrawl, Agent Browser and more frameworks, CLIs, MCP tools and hosted browsers that let AI agents browse and automate the web. Every entry verified.
+A curated list of 48 browser tools for AI agents - Browser Use, Firecrawl, Agent Browser and more frameworks, CLIs, MCP tools and hosted browsers that let AI agents browse and automate the web. Every entry verified.
 
 ## Why This List
 
-AI agents do their best work when they can use the web like a person: open pages, click, fill forms and pull out data. Agent browser tools give them that browser. This list keeps it simple: 45 browser tools for AI agents, covering browser agent frameworks, browser CLIs and MCP tools, hosted browsers and web data tools, and agentic browsers and extensions. Consumer AI browsers on their own, and general desktop computer-use agents, do not fit this list. Each entry is one line: name, what it does, and link.
+AI agents do their best work when they can use the web like a person: open pages, click, fill forms and pull out data. Agent browser tools give them that browser. This list keeps it simple: 48 browser tools for AI agents, covering browser agent frameworks, browser CLIs and MCP tools, hosted browsers and web data tools, and agentic browsers and extensions. Consumer AI browsers on their own, and general desktop computer-use agents, do not fit this list. Each entry is one line: name, what it does, and link.
 
 ## Contents
 
 - [Browser Agent Frameworks](#browser-agent-frameworks) - 7 browser agent frameworks
-- [Browser CLIs and MCP Tools](#browser-clis-and-mcp-tools) - 17 browser CLIs and MCP tools
+- [Browser CLIs and MCP Tools](#browser-clis-and-mcp-tools) - 19 browser CLIs and MCP tools
 - [Hosted Browsers and Web Data](#hosted-browsers-and-web-data) - 8 hosted browsers and web data tools
-- [Agentic Browsers and Extensions](#agentic-browsers-and-extensions) - 13 agentic browsers and extensions
+- [Agentic Browsers and Extensions](#agentic-browsers-and-extensions) - 14 agentic browsers and extensions
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
 - [License](#license)
@@ -51,6 +51,8 @@ AI agents do their best work when they can use the web like a person: open pages
 | [browserfriend](https://github.com/singh-pk/browserfriend) | Free open-source Apache-2.0 MCP server that lets AI agents use a real Chrome at a human pace with a prompt-injection guard, using far fewer tokens than Playwright MCP. |
 | [Scout](https://github.com/klarlabs-studio/scout) | Open-source Go CLI and MCP server for browser automation in one binary, with verified actions and durable task runs, no account. |
 | [Ghosthand](https://github.com/0xweird0/ghosthand) | Free open-source MCP server that lets agents read pages as compact text and click, type, drag and draw with a visible cursor in Chrome and Firefox, 100% local. |
+| [dbrowser](https://github.com/Ravikisha/dbrowser) | Free open-source MIT browser agent and MCP server that picks each click with a small scoring model so a task costs a fraction of a cent, alpha |
+| [Integrated Browser MCP](https://github.com/thimo/vscode-integrated-browser-mcp) | Free MIT VS Code extension that exposes the built-in browser to Claude Code and other agents over MCP and HTTP, with your session cookies and localhost |
 
 ## Hosted Browsers and Web Data
 
@@ -82,6 +84,7 @@ AI agents do their best work when they can use the web like a person: open pages
 | [Browser4Agent](https://github.com/mantou132/browser4agent) | Open-source MCP service and browser extension that lets AI agents use your real logged-in Chrome, Edge or Firefox tabs, with site-specific page tools. |
 | [Stoic Browser](https://stoicbrowser.com/) | Free desktop browser for AI agents with signed-in workspaces per product, an MCP server and 25 coding agents built in, no account needed. |
 | [BrowserDo·Embiody](https://embiody.com/browserdo/) | Open-source MCP server plus free browser built for AI agents to work in background tabs with your sign-ins, no account needed. |
+| [Meridian](https://github.com/Undermove/meridian-browser) | Free open-source MIT Arc-style Chromium browser for Mac and Windows with a 28-tool MCP server and a Claude Code workbench, no account |
 
 ## Related Lists
 

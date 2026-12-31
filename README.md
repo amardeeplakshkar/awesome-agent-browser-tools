@@ -1,17 +1,17 @@
 # Awesome Agent Browser Tools - Browser Tools for AI Agents
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-agent-browser-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-agent-browser-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-54-blue.svg)](https://github.com/amardeeplakshkar/awesome-agent-browser-tools)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-agent-browser-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-agent-browser-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-55-blue.svg)](https://github.com/amardeeplakshkar/awesome-agent-browser-tools)
 
-A curated list of 54 browser tools for AI agents - Browser Use, Firecrawl, Agent Browser and more frameworks, CLIs, MCP tools and hosted browsers that let AI agents browse and automate the web. Every entry verified.
+A curated list of 55 browser tools for AI agents - Browser Use, Firecrawl, Agent Browser and more frameworks, CLIs, MCP tools and hosted browsers that let AI agents browse and automate the web. Every entry verified.
 
 ## Why This List
 
-AI agents do their best work when they can use the web like a person: open pages, click, fill forms and pull out data. Agent browser tools give them that browser. This list keeps it simple: 54 browser tools for AI agents, covering browser agent frameworks, browser CLIs and MCP tools, hosted browsers and web data tools, and agentic browsers and extensions. Consumer AI browsers on their own, and general desktop computer-use agents, do not fit this list. Each entry is one line: name, what it does, and link.
+AI agents do their best work when they can use the web like a person: open pages, click, fill forms and pull out data. Agent browser tools give them that browser. This list keeps it simple: 55 browser tools for AI agents, covering browser agent frameworks, browser CLIs and MCP tools, hosted browsers and web data tools, and agentic browsers and extensions. Consumer AI browsers on their own, and general desktop computer-use agents, do not fit this list. Each entry is one line: name, what it does, and link.
 
 ## Contents
 
 - [Browser Agent Frameworks](#browser-agent-frameworks) - 7 browser agent frameworks
-- [Browser CLIs and MCP Tools](#browser-clis-and-mcp-tools) - 25 browser CLIs and MCP tools
+- [Browser CLIs and MCP Tools](#browser-clis-and-mcp-tools) - 26 browser CLIs and MCP tools
 - [Hosted Browsers and Web Data](#hosted-browsers-and-web-data) - 8 hosted browsers and web data tools
 - [Agentic Browsers and Extensions](#agentic-browsers-and-extensions) - 14 agentic browsers and extensions
 - [Related Lists](#related-lists)
@@ -59,6 +59,7 @@ AI agents do their best work when they can use the web like a person: open pages
 | [Agent Browser Use](https://github.com/cavaldos/agent-browser-use) | Free open-source MCP server and live web viewer that lets coding agents drive a real Chrome with persistent logins, flow recording and one-click take-over |
 | [Zynlex](https://github.com/webtools-dotcom/Zynlex) | Free open-source Apache-2.0 browser MCP server and Windows developer browser that lets coding agents test your localhost app in the same visible window, with one-call script checks |
 | [Auto Browser](https://github.com/LvcidPsyche/auto-browser) | Free MIT MCP-native browser control plane that gives agents a real Playwright browser with human takeover over noVNC, reusable auth profiles, approvals and audit trails, local-first |
+| [Blood Browser](https://github.com/context-dot-dev/blood-browser) | Free open-source MIT headless browser in one 26 MB file with a built-in MCP server for Claude Code, Codex and Cursor, plus CDP and WebDriver, pre-alpha with no security audit yet |
 
 ## Hosted Browsers and Web Data
 
